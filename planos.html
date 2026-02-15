@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planos - CodeUp Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter', sans-serif;
+    color:white;
+    background: linear-gradient(-45deg, #0f0f14, #111827, #0f0f14);
+    background-size:300% 300%;
+    animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+header{
+    text-align:center;
+    padding:60px 20px 20px;
+}
+
+header h1{
+    font-family:'Poppins', sans-serif;
+    font-size:34px;
+}
+
+header p{
+    color:#aaa;
+    margin-top:10px;
+}
+
+.planos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:60px 8%;
+}
+
+.card{
+    background:#151520;
+    padding:35px;
+    border-radius:18px;
+    border:1px solid #00e0ff44;
+    text-align:center;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px #00e0ff55;
+}
+
+.destaque{
+    border:2px solid #00e0ff;
+    box-shadow:0 0 30px #00e0ff55;
+}
+
+.card h2{
+    font-family:'Poppins', sans-serif;
+    margin-bottom:10px;
+}
+
+.preco{
+    font-size:28px;
+    margin:20px 0;
+    color:#00e0ff;
+    font-weight:600;
+}
+
+ul{
+    list-style:none;
+    margin-bottom:25px;
+}
+
+ul li{
+    margin:10px 0;
+    color:#bbb;
+}
+
+.botao{
+    display:inline-block;
+    background:#00e0ff;
+    color:black;
+    padding:12px 22px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.botao:hover{
+    box-shadow:0 0 15px #00e0ff88;
+}
+
+.voltar{
+    text-align:center;
+    padding:40px;
+}
+
+.voltar a{
+    color:#00e0ff;
+    text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Planos e Investimentos</h1>
+    <p>Soluções acessíveis para cada nível de negócio.</p>
+</header>
+
+<section class="planos">
+
+    <div class="card">
+        <h2>Plano Start</h2>
+        <div class="preco">R$ 50</div>
+        <ul>
+            <li>✔ Site simples 1 página</li>
+            <li>✔ Design moderno</li>
+            <li>✔ Responsivo</li>
+            <li>✔ Suporte inicial</li>
+        </ul>
+        <a class="botao" href="https://wa.me/5515974011938" target="_blank">
+            Contratar
+        </a>
+    </div>
+
+    <div class="card destaque">
+        <h2>Plano Pro</h2>
+        <div class="preco">R$ 100</div>
+        <ul>
+            <li>✔ Até 5 páginas</li>
+            <li>✔ Design personalizado</li>
+            <li>✔ Otimização básica</li>
+            <li>✔ Integração WhatsApp</li>
+            <li>✔ Suporte prioritário</li>
+        </ul>
+        <a class="botao" href="https://wa.me/5515974011938" target="_blank">
+            Mais Escolhido
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>Plano Premium</h2>
+        <div class="preco">R$ 200</div>
+        <ul>
+            <li>✔ Site completo profissional</li>
+            <li>✔ Design exclusivo</li>
+            <li>✔ Performance otimizada</li>
+            <li>✔ SEO básico</li>
+            <li>✔ Suporte estendido</li>
+        </ul>
+        <a class="botao" href="https://wa.me/5515974011938" target="_blank">
+            Contratar
+        </a>
+    </div>
+
+</section>
+
+<div class="voltar">
+    <a href="index.html">← Voltar para o início</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serviço - CodeUp Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter', sans-serif;
+    color:white;
+    background: linear-gradient(-45deg, #0f0f14, #111827, #0f0f14);
+    background-size:300% 300%;
+    animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    max-width:750px;
+    margin:100px auto;
+    padding:45px;
+    background:#151520;
+    border-radius:16px;
+    border:1px solid #00e0ff55;
+    box-shadow:0 0 25px #00e0ff22;
+}
+
+h1{
+    font-family:'Poppins', sans-serif;
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+p{
+    color:#bbb;
+    line-height:1.7;
+    font-size:15px;
+}
+
+.botao{
+    display:inline-block;
+    margin-top:30px;
+    background:#00e0ff;
+    color:black;
+    padding:14px 22px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.botao:hover{
+    box-shadow:0 0 15px #00e0ff88;
+    transform:translateY(-3px);
+}
+
+.voltar{
+    display:inline-block;
+    margin-top:20px;
+    color:#00e0ff;
+    text-decoration:none;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 id="titulo"></h1>
+    <p id="descricao"></p>
+
+    <a class="botao" href="https://wa.me/5515974011938" target="_blank">
+        Solicitar Orçamento no WhatsApp
+    </a>
+
+    <br>
+    <a class="voltar" href="index.html">
+        ← Voltar para o início
+    </a>
+
+</div>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+const tipo = params.get("tipo");
+
+const conteudo = {
+
+    sites:{
+        titulo:"Criação de Sites",
+        descricao:"Desenvolvemos sites modernos, rápidos e totalmente responsivos para empresas, comércios e profissionais. Estrutura otimizada, visual profissional e foco em conversão para transformar visitantes em clientes e fortalecer sua presença digital."
+    },
+
+    cardapios:{
+        titulo:"Cardápios Digitais",
+        descricao:"Criamos cardápios digitais organizados, interativos e fáceis de usar, ideais para restaurantes, lanchonetes e delivery. Um visual profissional que valoriza seus produtos e facilita o processo de pedidos."
+    },
+
+    logos:{
+        titulo:"Criação de Logos",
+        descricao:"Desenvolvemos logos estratégicas e profissionais que fortalecem sua identidade visual. Cada design é pensado para transmitir credibilidade, modernidade e reconhecimento de marca."
+    },
+
+    banners:{
+        titulo:"Banners",
+        descricao:"Produção de banners digitais impactantes para promoções, campanhas e divulgação. Artes criadas estrategicamente para chamar atenção e gerar mais resultados."
+    },
+
+    capas:{
+        titulo:"Capas para Redes Sociais",
+        descricao:"Capas profissionais para Instagram, Facebook, YouTube e outras redes sociais. Visual alinhado com sua identidade para transmitir organização e autoridade digital."
+    },
+
+    edicao:{
+        titulo:"Edição de Foto",
+        descricao:"Tratamento profissional de imagens com correção de cores, iluminação, nitidez e ajustes avançados para deixar suas fotos com qualidade superior."
+    },
+
+    restauracao:{
+        titulo:"Restauração de Fotos",
+        descricao:"Recuperação de fotos antigas, rasgadas ou danificadas. Restauramos memórias importantes utilizando técnicas digitais avançadas."
+    },
+
+    melhoria:{
+        titulo:"Melhorar Imagem",
+        descricao:"Aumento de qualidade, resolução e nitidez de imagens. Ideal para fotos borradas ou de baixa qualidade que precisam de melhoria profissional."
+    }
+
+};
+
+if(conteudo[tipo]){
+    document.getElementById("titulo").innerText = conteudo[tipo].titulo;
+    document.getElementById("descricao").innerText = conteudo[tipo].descricao;
+} else {
+    document.getElementById("titulo").innerText = "Serviço";
+    document.getElementById("descricao").innerText = "Selecione um serviço na página inicial.";
+}
+
+</script>
+
+</body>
+</html>

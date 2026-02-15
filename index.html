@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeUp Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter', sans-serif;
+    color:white;
+    background: linear-gradient(-45deg, #0f0f14, #111827, #0f0f14);
+    background-size:300% 300%;
+    animation: bg 12s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+header{
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #00e0ff33;
+}
+
+.left-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.planos-icon{
+    font-size:22px;
+    text-decoration:none;
+    color:#00e0ff;
+    transition:0.3s;
+}
+
+.planos-icon:hover{
+    text-shadow:0 0 10px #00e0ff;
+}
+
+.logo{
+    font-family:'Poppins', sans-serif;
+    font-size:24px;
+    color:#00e0ff;
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#ccc;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#00e0ff;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px 60px;
+}
+
+.hero h1{
+    font-family:'Poppins', sans-serif;
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#bbb;
+    max-width:600px;
+    margin:auto;
+}
+
+.services{
+    padding:60px 8%;
+}
+
+.services h2{
+    text-align:center;
+    font-family:'Poppins', sans-serif;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#151520;
+    padding:25px;
+    border-radius:12px;
+    border:1px solid #00e0ff44;
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.card:hover{
+    border:1px solid #00e0ff;
+    box-shadow:0 0 15px #00e0ff66;
+    transform:translateY(-5px);
+}
+
+.card h3{
+    font-family:'Poppins', sans-serif;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:14px;
+    color:#aaa;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #00e0ff33;
+    color:#777;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:12px 18px;
+    border-radius:50px;
+    text-decoration:none;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="left-area">
+        <!-- Ícone de Planos -->
+        <a href="planos.html" class="planos-icon" title="Ver Planos">
+            💳
+        </a>
+
+        <div class="logo">CodeUp Solutions</div>
+    </div>
+
+    <nav>
+        <a href="#servicos">Serviços</a>
+        <a href="https://wa.me/5515974011938" target="_blank">Contato</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+    <h1>Soluções Digitais Profissionais</h1>
+    <p>Desenvolvimento web e design moderno com identidade forte e visual impactante.</p>
+</section>
+
+<section class="services" id="servicos">
+    <h2>Nossos Serviços</h2>
+
+    <div class="grid">
+
+        <a href="servico.html?tipo=sites" class="card">
+            <h3>Criação de Sites</h3>
+            <p>Sites modernos e responsivos.</p>
+        </a>
+
+        <a href="servico.html?tipo=cardapios" class="card">
+            <h3>Cardápios Digitais</h3>
+            <p>Cardápios online interativos.</p>
+        </a>
+
+        <a href="servico.html?tipo=logos" class="card">
+            <h3>Criação de Logos</h3>
+            <p>Identidade visual profissional.</p>
+        </a>
+
+        <a href="servico.html?tipo=banners" class="card">
+            <h3>Banners</h3>
+            <p>Artes para campanhas.</p>
+        </a>
+
+        <a href="servico.html?tipo=capas" class="card">
+            <h3>Capas para Redes</h3>
+            <p>Capas personalizadas.</p>
+        </a>
+
+        <a href="servico.html?tipo=edicao" class="card">
+            <h3>Edição de Foto</h3>
+            <p>Tratamento profissional.</p>
+        </a>
+
+        <a href="servico.html?tipo=restauracao" class="card">
+            <h3>Restauração de Fotos</h3>
+            <p>Recuperação de imagens antigas.</p>
+        </a>
+
+        <a href="servico.html?tipo=melhoria" class="card">
+            <h3>Melhorar Imagem</h3>
+            <p>Aumento de qualidade.</p>
+        </a>
+
+    </div>
+</section>
+
+<footer>
+© 2026 CodeUp Solutions
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5515974011938" target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
